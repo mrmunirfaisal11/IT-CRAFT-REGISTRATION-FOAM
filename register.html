@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen py-12 px-4 sm:px-6 lg:px-8">
+
+    <div class="max-w-3xl mx-auto bg-white rounded-3xl shadow-xl shadow-slate-200/50 border border-slate-100 overflow-hidden">
+        
+        <!-- Form Header -->
+        <div class="bg-gradient-to-r from-indigo-600 to-indigo-800 px-8 py-10 text-white relative">
+            <div class="absolute top-0 right-0 w-32 h-32 bg-white/5 rounded-full blur-xl"></div>
+            <h2 class="text-3xl font-extrabold tracking-tight">IT Course Registration</h2>
+            <p class="text-indigo-200 text-sm mt-2">Please fill out all sections carefully to generate your official student profile and ID card.</p>
+        </div>
+
+        <!-- Main Form Starts -->
+        <form action="./download-id.html" method="GET" class="p-8 space-y-10">
+
+            <!-- SECTION 1: Location & Course Details -->
+            <section class="space-y-6">
+                <div class="border-b border-slate-100 pb-3 flex items-center gap-3">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 font-bold text-sm text-indigo-600">1</span>
+                    <h3 class="text-lg font-bold text-slate-900 tracking-tight">Location & Course Details</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Campus Location</label>
+                        <select required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition appearance-none">
+                            <option value="">Select Campus</option>
+                            <option value="main">Main Campus</option>
+                            <option value="city">City Center Branch</option>
+                            <option value="online">Online / Remote Learning</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Select IT Course</label>
+                        <select required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition appearance-none">
+                            <option value="">Choose a Discipline</option>
+                            <option value="fs">Full-Stack Web Development</option>
+                            <option value="uiux">UI/UX Design Masterclass</option>
+                            <option value="cyber">Cyber Security Essentials</option>
+                            <option value="ai">AI & Machine Learning</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECTION 2: Personal Information -->
+            <section class="space-y-6">
+                <div class="border-b border-slate-100 pb-3 flex items-center gap-3">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 font-bold text-sm text-indigo-600">2</span>
+                    <h3 class="text-lg font-bold text-slate-900 tracking-tight">Personal Information</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="md:col-span-2">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Full Name</label>
+                        <input type="text" placeholder="John Doe" required
+                            class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Email Address</label>
+                        <input type="email" placeholder="johndoe@example.com" required
+                            class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Phone Number</label>
+                        <input type="tel" placeholder="+92 300 1234567" required
+                            class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition">
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECTION 3: Education & Technical Details -->
+            <section class="space-y-6">
+                <div class="border-b border-slate-100 pb-3 flex items-center gap-3">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 font-bold text-sm text-indigo-600">3</span>
+                    <h3 class="text-lg font-bold text-slate-900 tracking-tight">Education & Technical Details</h3>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Highest Qualification</label>
+                        <select required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition appearance-none">
+                            <option value="">Select Education</option>
+                            <option value="matric">Matric / O-Levels</option>
+                            <option value="inter">Intermediate / A-Levels</option>
+                            <option value="bachelors">Bachelors Degree</option>
+                            <option value="masters">Masters or Above</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Prior Programming Experience?</label>
+                        <select required class="w-full px-4 py-3 bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:border-indigo-500 focus:ring-2 focus:ring-indigo-100 transition appearance-none">
+                            <option value="beginner">Absolute Beginner (No experience)</option>
+                            <option value="intermediate">Intermediate (Knows basics HTML/CSS)</option>
+                            <option value="advanced">Advanced (Knows languages like JS/Python)</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECTION 4: Upload Picture -->
+            <section class="space-y-6">
+                <div class="border-b border-slate-100 pb-3 flex items-center gap-3">
+                    <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-indigo-50 font-bold text-sm text-indigo-600">4</span>
+                    <h3 class="text-lg font-bold text-slate-900 tracking-tight">Upload Passport Size Picture</h3>
+                </div>
+                <div class="mt-1 flex justify-center px-6 pt-5 pb-6 border-2 border-slate-200 border-dashed rounded-2xl bg-slate-50 hover:bg-slate-100/50 transition">
+                    <div class="space-y-2 text-center">
+                        <svg class="mx-auto h-10 w-10 text-slate-400" stroke="currentColor" fill="none" viewBox="0 0 48 48" aria-hidden="true">
+                            <path d="M28 8H12a4 4 0 00-4 4v20m32-12v8m0 0v8a4 4 0 01-4 4H12a4 4 0 01-4-4v-4m32-4l-3.172-3.172a4 4 0 00-5.656 0L28 28M8 32l9.172-9.172a4 4 0 015.656 0L28 28m0 0l4-4m4-24h8m-4-4v8m-12 4h.02" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                        <div class="flex text-sm text-slate-600 justify-center">
+                            <label class="relative cursor-pointer bg-transparent rounded-md font-bold text-indigo-600 hover:text-indigo-500 focus-within:outline-none">
+                                <span>Upload a file</span>
+                                <input type="file" required class="sr-only" accept="image/*">
+                            </label>
+                            <p class="pl-1">or drag and drop</p>
+                        </div>
+                        <p class="text-xs text-slate-400">PNG, JPG, JPEG up to 2MB (Used for ID Card)</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- SECTION 5: Important Notice & Terms -->
+            <section class="space-y-6 bg-slate-50 p-6 rounded-2xl border border-slate-100">
+                <!-- Important Notice -->
+                <div class="space-y-2">
+                    <h4 class="text-xs font-black uppercase tracking-wider text-amber-600 flex items-center gap-1.5">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd" />
+                        </svg>
+                        Important Notice:
+                    </h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">
+                        Form submit karne ke baad aapka official digital student card generate ho jayega. Baraye meharbani form me entered data (Naam aur Course) durust rakhein kyunke yehi data ID card par automatically print hoga. Duplicate submissions allow nahi hain.
+                    </p>
+                </div>
+
+                <!-- Terms and Conditions Checkbox -->
+                <div class="flex items-start pt-2 border-t border-slate-200/60">
+                    <div class="flex items-center h-5">
+                        <input id="terms" type="checkbox" required class="focus:ring-indigo-500 h-4 w-4 text-indigo-600 border-slate-300 rounded">
+                    </div>
+                    <div class="ml-3 text-xs">
+                        <label for="terms" class="font-medium text-slate-700">I agree to the Terms and Conditions</label>
+                        <p class="text-slate-400 mt-0.5">I confirm that all provided academic and personal data is authentic.</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <!-- Submit / Registration Button -->
+            <div class="pt-4">
+                <button type="submit" 
+                    class="w-full bg-emerald-500 text-white font-bold py-4 px-6 rounded-2xl hover:bg-emerald-600 transition-all duration-300 shadow-lg shadow-emerald-100 hover:shadow-xl hover:-translate-y-0.5 flex justify-center items-center text-base tracking-wide">
+                    Complete Registration & Generate ID
+                </button>
+            </div>
+
+        </form>
+        <!-- Main Form Ends -->
+
+    </div>
+
+</body>
+</html>
