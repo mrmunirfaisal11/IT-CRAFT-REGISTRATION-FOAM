@@ -74,6 +74,29 @@
         
     </main>
     
-    
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        // LocalStorage se student ka data nikalna
+        const studentData = JSON.parse(localStorage.getItem('registeredStudent'));
+
+        if (studentData) {
+            // Farz karein aapke ID card par in IDs ke elements hain:
+            document.getElementById('cardName').innerText = studentData.fullname;
+            document.getElementById('cardCourse').innerText = studentData.course;
+            document.getElementById('cardImage').src = studentData.imageUrl;
+        } else {
+            alert("No student data found! Please register first.");
+            window.location.href = "./index.html"; // Wapis form par bhejne k liye
+        }
+    });
+</script>
+
+
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="app.js"></script>
 </body>
 </html>
